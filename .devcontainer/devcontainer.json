@@ -1,0 +1,8 @@
+{
+  "name": "Order desk lab",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:26",
+  "postCreateCommand": "npm ci && npx playwright install --with-deps chromium",
+  "forwardPorts": [5173],
+  "portsAttributes": { "5173": { "label": "Order desk", "onAutoForward": "openPreview" } },
+  "customizations": { "vscode": { "extensions": ["GitHub.copilot-chat"] } }
+}
